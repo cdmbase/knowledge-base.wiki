@@ -1,0 +1,1 @@
+To use node's require you can use require.__$__nodeRequire('util') in vscode.

@@ -5,7 +5,7 @@ vscode
 
 OS X
 
-git clone https://github.com/microsoft/vscode
+git clone https://github.com/veeramarni/vscode
 cd vscode
 ./scripts/npm.sh install
 

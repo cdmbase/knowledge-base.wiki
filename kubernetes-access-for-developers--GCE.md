@@ -1,4 +1,4 @@
-To access the GCE, Kubernetes environment, the developer would received a secret which looks as below. 
+To access the GCE, Kubernetes environment, the developer would received a secret from admins which looks as below. 
 
 ```
 clusters:

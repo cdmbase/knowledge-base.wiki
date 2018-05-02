@@ -20,11 +20,11 @@ users:
     token: ya29.c.El-vBVYGOYpfvKetKuLvbLtR3ZOANGqX2s8j55ibvf9PDdaSFmreKTZMOuhDBPxjXChHuB100nUwWtuc_8GUeTfOvGsq9n4Tt7Nl8nhRjin6S9gnq1lPdltZsuycQON3Ng
 ```
 
-install kubectl and place above secret as ~/.kube file
+* install kubectl and place above secret as ~/.kube file
 
 you can install `kubectl` from [here](https://kubernetes.io/docs/tasks/tools/install-kubectl/)
 
-install helm and run this command
+* install helm and run this command
 
 ```
 curl https://raw.githubusercontent.com/kubernetes/helm/master/scripts/get > get_helm.sh
@@ -32,5 +32,5 @@ curl https://raw.githubusercontent.com/kubernetes/helm/master/scripts/get > get_
  ./get_helm.sh
 ```
 
-We will provide you namespace to use. In below case, `igor` was namespace you need to use to do any operations. 
+* We will provide you namespace to use. In below case, `igor` was namespace you need to use to do any operations. 
 `helm init --tiller-namespace igor`

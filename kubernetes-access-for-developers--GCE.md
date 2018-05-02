@@ -1,0 +1,36 @@
+To access the GCE, Kubernetes environment, the developer would received a secret which looks as below. 
+
+```
+clusters:
+- cluster:
+    certificate-authority-data: LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURDekNDQWZPZ0F3SUJBZ0lRVituNFJjeDBKc3BhRW80bmozanpvakFOQmdrcWhraUc5dzBCQVFzRkFEQXYKTVMwd0t3WURWUVFERXlRMVpqZzVNakV3TVMwMFpEY3pMVFJpTTJVdE9HTm1OaTFsWkRZMVptRm1OV1l4T1dRdwpIaGNOTVRnd05EQTJNVFV3TXpRMVdoY05Nak13TkRBMU1UWXdNelExV2pBdk1TMHdLd1lEVlFRREV5UTFaamc1Ck1qRXdNUzAwWkRjekxUUmlNMlV0T0dObU5pMWxaRFkxWm1GbU5XWXhPV1F3Z2dFaU1BMEdDU3FHU0liM0RRRUIKQVFVQUE0SUJEd0F3Z2dFS0FvSUJBUUMyRUNWdHVhcTR2Q0o5bm5jeEFJV2M5UVd5SHJiamJiN1lodGkrWFM0aQpFZy9zU1FSYWVyZjkrRTBxb3Eya2EwcEF1UitmdHpVSVlzTGRJbUlraUtIQ0NacGlGVTB5cmlOYW9XYlAzRGtQCnE0N1cvdThvWCtZK2tvc1EzWHNqZ1FJblBYZ3dkVmZ4azlIQ0hQQjV3Nis2U1Q0c0V2N0JMeEFRL0pGamNxWmwKUEJBc3pPQXIvWE9oY0dJTEl1eWR1NVZKUVhNejl2V2xIdHJnYjIwT3AzeTZpMUZWRUVXTWtSc2pqdkdmSHhOLwoxZkkrM21aREdxUmFtMGxXTmxqMzhCMVJWUGpXRU0yenBsRGlEUy9NVGljYkZHZ09PalZ0ZW1zM1VRMnFNK01TCjBnTFl1bllwR0V6SnNTY1JaMCszQVVXNGVhK3h1UXFCSU83Q1BpWUxFM0hqQWdNQkFBR2pJekFoTUE0R0ExVWQKRHdFQi93UUVBd0lDQkRBUEJnTlZIUk1CQWY4RUJUQURBUUgvTUEwR0NTcUdTSWIzRFFFQkN3VUFBNElCQVFBVgoyYU95TXlRV0poMDdNMXpJZWhsUjEyemNJa3Z6aTBoUEpPRkZPS2dqaTMydUZIMFBIQmhrYzJNRjhGQ1diZnpxClBNLzBSbENKenFHTFVTNDZENVQ2UEY4TGd4M2hoYW0wc01VMWdDQmZrRUovVDhKKzB1SlBoQmlITWhFUThFeHEKRW5pclA4ZnhkTEZUSkNrNTVkem1sZEtCeE5SNTVUNVdLbmxNU0JkNmU2Mk9oMzlYRFFSODNrNFNUNHJWVWM3WgpQZmJqQ3ZKdXdMVUgrckZKelplVHBHT1prRXdOZ2t4cDJPdTNMWERQSmhxWHQzV0tXV043bHV6S1NIdm5xOFV1Cko5aVhVcUdpZmYveFFhK1ZZTjF6VlAxU1JUMUpRSXdlQmRpV1pHZGI5akpCUUJ2WmRCNi9qK1JwVk1zenI4dEgKUWMyVXNLR2prd2pGSnZDRFVHZ0oKLS0tLS1FTkQgQ0VSVElGSUNBVEUtLS0tLQo=
+    server: https://35.193.244.177
+  name: gke_stack-test-186501_us-central1-a_staging-stack
+contexts:
+- context:
+    cluster: gke_stack-test-186501_us-central1-a_staging-stack
+    user: gke_stack-test-186501_us-central1-a_staging-stack
+  name: gke_stack-test-186501_us-central1-a_staging-stack
+current-context: gke_stack-test-186501_us-central1-a_staging-stack
+kind: Config
+preferences: {}
+users:
+- name: gke_stack-test-186501_us-central1-a_staging-stack
+  user:
+    token: ya29.c.El-vBVYGOYpfvKetKuLvbLtR3ZOANGqX2s8j55ibvf9PDdaSFmreKTZMOuhDBPxjXChHuB100nUwWtuc_8GUeTfOvGsq9n4Tt7Nl8nhRjin6S9gnq1lPdltZsuycQON3Ng
+```
+
+install kubectl and place above secret as ~/.kube file
+
+you can install `kubectl` from [here](https://kubernetes.io/docs/tasks/tools/install-kubectl/)
+
+install helm and run this command
+
+```
+curl https://raw.githubusercontent.com/kubernetes/helm/master/scripts/get > get_helm.sh
+ chmod 700 get_helm.sh
+ ./get_helm.sh
+```
+
+We will provide you namespace to use. In below case, `igor` was namespace you need to use to do any operations. 
+`helm init --tiller-namespace igor`

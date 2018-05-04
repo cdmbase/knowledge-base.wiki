@@ -62,20 +62,17 @@ $ git-crypt add-gpg-user --trusted jenkins
 10- Commit and push to you branch
 
 
-# Encrypting secret files for users to add
+# Adding user key to a repo
 
-1- install
-`
-
-2- generate and export key
-In your local machine generate gpg key pair for jenkins with no passphrase (if it's new instance other wise skip this step and use the existing one)
-`gpg --gen-key`
-> add the name and email 'jenkins' and 'jenkins@cdebase.com' (please note that this key is already created this is just an example) 
-
-Export public key to a file
-
-`gpg --export -a YOUR_NAME > public.key`
-
-3- Edit to add user key. 
-
-
+```
+$ gpg --import public.key
+$ gpg --edit-key marni.srikanth@gmail.com
+$ git-crypt add-gpg-user --trusted marni.srikanth@gmail.com
+```
+at editing key set trust to 5
+```
+> trust
+> 5
+> y
+> quit
+```

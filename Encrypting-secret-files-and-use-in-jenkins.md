@@ -51,6 +51,7 @@ $ touch .gitattributes
 edit the file  `.gitattributes` and add the following line to it 
 `<SECRET_FILE_DIRECTORY> filter=git-crypt diff=git-crypt`
 save and exit
+<br />
 9- Add users to the repo
 ```
 $ cd repo

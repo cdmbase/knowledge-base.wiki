@@ -21,6 +21,6 @@ $ git push
 
 #### For using the chart
 ```
-$ helm repo add https://TOKEN@raw.githubusercontent.com/USER/REPO/BRANCH
+$ helm repo add REPO_NAME https://TOKEN@raw.githubusercontent.com/USER/REPO/BRANCH
 $ helm repo update
 ```

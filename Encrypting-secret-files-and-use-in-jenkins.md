@@ -8,7 +8,7 @@ $ kubectl exec -it <JENKINS_POD> bash -n <NAMESPACE>
 ```
 2- Make new directory to add gpg keys
 ```
-# cd /
+# cd /var/jenkins_home
 # mkdir keys
 ```
 3- In your local machine generate gpg key pair for jenkins with no passphrase (if it's new instance other wise skip this step and use the existing one)
@@ -23,13 +23,13 @@ $ gpg --export-secret-key -a jenkins > private.key
 ```
 5- Copy the exported keys to jenkins pod in the directory /keys
 ```
-$ kubectl cp public.key <JENKINS_POD>:/keys -n <NAMESPACE>
-$ kubectl cp private.key <JENKINS_POD>:/keys -n <NAMESPACE>
+$ kubectl cp public.key <JENKINS_POD>:/var/jenkins_home/keys -n <NAMESPACE>
+$ kubectl cp private.key <JENKINS_POD>:/var/jenkins_home/keys -n <NAMESPACE>
 ```
 6- Import the keys in jenkins instance
 ```
 $ kubectl exec -it <JENKINS_POD> bash -n <NAMESPACE>
-# cd /keys 
+# cd /var/jenkins_home/keys 
 # gpg --import public.key
 # gpg --allow-secret-key-import --import private.key
 # gpg --list-keys

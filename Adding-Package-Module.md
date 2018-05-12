@@ -2,7 +2,7 @@
 
 * Modify the `name` in `package.json` of the module to the right name.
 
-* Modify the `output.library` name to use the above name. 
+* Modify the `output.library` name to use the above name in `webpack.config.js`. 
 
 * Run `npm run lerna` from root directory so that `lerna` will create all symbolic links for the package to run. If `lerna` fails, just ignore, we only want `lerna` to create links. 
 

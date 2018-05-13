@@ -5,7 +5,12 @@ To install
 
 `pack-repo` is a draft plugin that allows one to manage pack repositories. It gets installed by default as part of `draft init`
 
+Try logging into GKE Docker before running `draft up`.
+--
+docker login -u _json_key -p "$(cat ../../config/development/gke-docker.json)" https://gcr.io
 
+BELOW COMMANDS NOT WORKING
+----------
 Draft needs to push docker images to a container registry. On GKE, it’s easy to use Google Container Registry. To do it, you need some auth token setup.
 
 First, get the access token,

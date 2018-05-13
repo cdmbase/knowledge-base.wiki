@@ -26,5 +26,5 @@ Export path
 
 For example, in Mac it looks like below.
 ```
-export PATH=$PATH:/Users/<user>/go/src/github.com/Azure/brigade/bin/bin
+export PATH=$PATH:/Users/`whoami`/go/src/github.com/Azure/brigade/bin
 ```

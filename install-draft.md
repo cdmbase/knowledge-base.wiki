@@ -1,5 +1,6 @@
 
-To install
+To install draft
+
 `brew install draft`
 
 
@@ -7,7 +8,17 @@ To install
 
 Try logging into GKE Docker before running `draft up`.
 --
+set draft registry to google project id.
+
+```
+draft config set registry gcr.io/<project_id>
+```
+
+login to google container registry
+
+```
 docker login -u _json_key -p "$(cat ../../config/development/gke-docker.json)" https://gcr.io
+```
 
 BELOW COMMANDS NOT WORKING
 ----------

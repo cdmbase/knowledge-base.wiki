@@ -1,5 +1,6 @@
 # Encrypting secret files and use in jenkins
 This document explains how to encrypt files in a repo using gpg keys and giving jenkins access to these files
+
 1- In jenkins instance install git-crypt and gnupg2
 ```
 $ kubectl exec -it <JENKINS_POD> bash -n <NAMESPACE>

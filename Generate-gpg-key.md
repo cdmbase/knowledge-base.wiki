@@ -12,7 +12,7 @@
 5- share the public key with the repo admin to add 
 <br />
 > Note for repo admin to add someone's key to a repo you must be able to decrypt it (your key on it)
-> admin follow the link to add user key.
+> Follow the link to add user key.
 https://github.com/cdmbase/knowledge-base/wiki/Encrypting-secret-files-and-use-in-jenkins#adding-user-key-to-a-repo
 
 6- Start decrypting by running the git-crypt command in the repo

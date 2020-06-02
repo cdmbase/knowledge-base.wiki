@@ -76,6 +76,7 @@ at editing key set trust to 5
 > y
 > quit
 ```
+
 $ cd repo
 $ git-crypt add-gpg-user --trusted user@email.com
 $ git push

@@ -68,9 +68,6 @@ $ git-crypt add-gpg-user --trusted jenkins
 ```
 $ gpg --import public.key
 $ gpg --edit-key user@email.com
-$ cd repo
-$ git-crypt add-gpg-user --trusted user@email.com
-$ git push
 ```
 at editing key set trust to 5
 ```
@@ -79,3 +76,6 @@ at editing key set trust to 5
 > y
 > quit
 ```
+$ cd repo
+$ git-crypt add-gpg-user --trusted user@email.com
+$ git push

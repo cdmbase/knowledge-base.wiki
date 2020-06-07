@@ -64,7 +64,7 @@ $ git-crypt add-gpg-user --trusted jenkins
 
 
 # Adding user key to a repo
-
+1. Add public key to gpg if it is not added yet otherwise skip to step 2. 
 ```
 $ gpg --import public.key
 $ gpg --edit-key user@email.com
@@ -76,7 +76,7 @@ $ gpg --edit-key user@email.com
 > y
 > quit
 ```
-
+2. Add the gpg user to git-crypt.
 ```
 $ cd repo
 $ git-crypt add-gpg-user --trusted user@email.com
